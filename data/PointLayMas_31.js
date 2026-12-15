@@ -1,0 +1,1 @@
+var json_PointLayMas_31 = {"type":"FeatureCollection","name":"PointLayMas_31","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","Nama":"Balai Desa Mipiran","Alamat":"Desa Mipiran"},"geometry":{"type":"Point","coordinates":[109.301115514271331,-7.364133930547224]}}]}

@@ -1,0 +1,1 @@
+var json_PointOlahraga_29 = {"type":"FeatureCollection","name":"PointOlahraga_29","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","Nama":"Lapangan Cadas Pangeran Mipiran","Alamat":"Desa Mipiran"},"geometry":{"type":"Point","coordinates":[109.300806659507757,-7.365316902808472]}}]}

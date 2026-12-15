@@ -1,0 +1,1 @@
+var json_PointPemakaman_33 = {"type":"FeatureCollection","name":"PointPemakaman_33","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","Nama":"TPU Desa Mipiran","Alamat":"Desa Mipiran"},"geometry":{"type":"Point","coordinates":[109.301090817530593,-7.362601347888575]}}]}
